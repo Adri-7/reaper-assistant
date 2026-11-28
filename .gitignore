@@ -1,0 +1,11 @@
+# Machine-specific MCP settings in this checkout
+/.codex/config.toml
+/.mcp.json
+
+# REAPER-generated backups and peak caches
+*.rpp-bak
+*.reapeaks
+
+# OS metadata
+.DS_Store
+Thumbs.db

@@ -1,0 +1,11 @@
+# Copy these sections into the song folder's .codex/config.toml.
+# Absolute Windows paths can use forward slashes.
+
+[mcp_servers.twelvetake]
+command = "uvx"
+args = ["twelvetake-reaper-mcp"]
+
+[mcp_servers.reaper_daemon]
+command = "python"
+# Replace this with the absolute path to reaper_mcp.py in your Daemon checkout.
+args = ["C:/path/to/reaper-daemon/reaper_mcp.py"]
