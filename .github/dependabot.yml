@@ -1,0 +1,7 @@
+version: 2
+updates:
+  # Proposes updates of the pinned Reaper Daemon submodule.
+  - package-ecosystem: gitsubmodule
+    directory: /
+    schedule:
+      interval: monthly
